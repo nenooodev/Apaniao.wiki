@@ -36,7 +36,7 @@ La secuencia sigue el orden lógico de construcción del producto: **1)** infrae
 
 ### Issues
 
-| # | Título | Categoría | Prioridad | Estimación | Responsable |
+| # | Título | Categoría | Prioridad | Estimación (días) | Responsable |
 | --: | :-- | :-- | :-- | --: | :-- |
 | [#51](https://github.com/nenooodev/Apaniao/issues/51) | BE-01 — Inicializar el proyecto backend con Node.js y Express | Backend | Alta | 2 d | @nenooodev |
 | [#52](https://github.com/nenooodev/Apaniao/issues/52) | BE-02 — Configurar variables de entorno y configuración del servidor | Backend | Alta | 1.5 d | @nenooodev |
@@ -71,7 +71,7 @@ La secuencia sigue el orden lógico de construcción del producto: **1)** infrae
 
 ### Issues
 
-| # | Título | Categoría | Prioridad | Estimación | Responsable |
+| # | Título | Categoría | Prioridad | Estimación (días) | Responsable |
 | --: | :-- | :-- | :-- | --: | :-- |
 | [#55](https://github.com/nenooodev/Apaniao/issues/55) | BE-05 — Implementar el modelo de usuario | Backend | Alta | 1 d | @nenooodev |
 | [#56](https://github.com/nenooodev/Apaniao/issues/56) | BE-06 — Implementar el registro de usuarios | Backend | Alta | 2 d | @nenooodev |
@@ -104,7 +104,7 @@ La secuencia sigue el orden lógico de construcción del producto: **1)** infrae
 
 ### Issues
 
-| # | Título | Categoría | Prioridad | Estimación | Responsable |
+| # | Título | Categoría | Prioridad | Estimación (días) | Responsable |
 | --: | :-- | :-- | :-- | --: | :-- |
 | [#61](https://github.com/nenooodev/Apaniao/issues/61) | BE-11 — Implementar el modelo de ingredientes | Backend | Media | 1 d | @nenooodev |
 | [#62](https://github.com/nenooodev/Apaniao/issues/62) | BE-12 — Implementar el modelo de despensa | Backend | Media | 1.5 d | @nenooodev |
@@ -138,7 +138,7 @@ La secuencia sigue el orden lógico de construcción del producto: **1)** infrae
 
 ### Issues
 
-| # | Título | Categoría | Prioridad | Estimación | Responsable |
+| # | Título | Categoría | Prioridad | Estimación (días) | Responsable |
 | --: | :-- | :-- | :-- | --: | :-- |
 | [#69](https://github.com/nenooodev/Apaniao/issues/69) | BE-19 — Implementar la consulta de menús | Backend | Media | 1.5 d | @nenooodev |
 | [#70](https://github.com/nenooodev/Apaniao/issues/70) | BE-20 — Implementar el modelo de lista de la compra | Backend | Media | 1 d | @nenooodev |
@@ -170,7 +170,7 @@ La secuencia sigue el orden lógico de construcción del producto: **1)** infrae
 
 ### Issues
 
-| # | Título | Categoría | Prioridad | Estimación | Responsable |
+| # | Título | Categoría | Prioridad | Estimación (días) | Responsable |
 | --: | :-- | :-- | :-- | --: | :-- |
 | [#72](https://github.com/nenooodev/Apaniao/issues/72) | BE-22 — Implementar validación de datos y manejo global de errores | Backend | Alta | 1.5 d | @nenooodev |
 | [#104](https://github.com/nenooodev/Apaniao/issues/104) | DB-08 — Crear índices para optimizar las consultas | Base de datos | Media | 1 d | @aaron050223 |
@@ -203,7 +203,7 @@ La secuencia sigue el orden lógico de construcción del producto: **1)** infrae
 
 ### Issues
 
-| # | Título | Categoría | Prioridad | Estimación | Responsable |
+| # | Título | Categoría | Prioridad | Estimación (días) | Responsable |
 | --: | :-- | :-- | :-- | --: | :-- |
 | [#108](https://github.com/nenooodev/Apaniao/issues/108) | DB-12 — Documentar los modelos y la estructura de datos | Base de datos | Baja | 1 d | @aaron050223 |
 | [#120](https://github.com/nenooodev/Apaniao/issues/120) | OPS-01 — Preparar el repositorio para el despliegue | DevOps | Media | 1.5 d | @apergom |
